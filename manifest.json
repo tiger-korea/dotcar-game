@@ -1,0 +1,25 @@
+{
+  "name": "도트카 강화",
+  "short_name": "도트카 강화",
+  "description": "도트카 강화, 레이싱, 주식, 부동산, 야바위, 클라우드 저장 및 게시판 게임",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1b2130",
+  "theme_color": "#1b2130",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
